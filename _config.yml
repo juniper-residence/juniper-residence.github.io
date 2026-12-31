@@ -1,0 +1,8 @@
+title: "juniper-residence"
+description: "juniper-residence official site"
+lang: en
+url: "https://juniper-residence.com"
+baseurl: ""
+
+plugins:
+  - jekyll-seo-tag
